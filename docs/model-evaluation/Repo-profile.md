@@ -41,6 +41,7 @@ The commands below were detected from the files of the repository. They were not
 | --- | --- | --- |
 | Validation | `composer validate` | `composer.json` |
 | Test | `vendor/bin/phpunit` | `phpunit.xml.dist` |
+| Pipeline step | `composer validate --no-check-publish --no-interaction` | `.github/workflows/ci.yml` |
 
 ## Actions that cannot be undone
 
